@@ -4,8 +4,8 @@ import { connect } from "cloudflare:sockets";
 
 // Variables
 const rootDomain = "amzarserver.my.id"; // Ganti dengan domain utama kalian
-const serviceName = "amzar-vpn2"; // Ganti dengan nama workers kalian
-const apiKey = "aa25ef567b069eb864c5b078c56af7ae7a764"; // Ganti dengan Global API key kalian (https://dash.cloudflare.com/profile/api-tokens)
+const serviceName = "vpn"; // Ganti dengan nama workers kalian
+const apiKey = "C6TbeDoOnkJqdZ8LJyeC21ZZDOfgfd5HO4SAJw9H8ed6f8a0"; // Ganti dengan Global API key kalian (https://dash.cloudflare.com/profile/api-tokens)
 const apiEmail = "amzarmuhammad742@gmail.com"; // Ganti dengan email yang kalian gunakan
 const accountID = "be262286f007957c5e47a97fc90410e3"; // Ganti dengan Account ID kalian (https://dash.cloudflare.com -> Klik domain yang kalian gunakan)
 const zoneID = "99168e45b832dcddd024db9d024be463"; // Ganti dengan Zone ID kalian (https://dash.cloudflare.com -> Klik domain yang kalian gunakan)
@@ -118,7 +118,7 @@ function getAllConfig(request, hostName, proxyList, page = 0) {
 
         // Build HTML
         const document = new Document(request);
-        document.setTitle("Welcome to <span class='text-blue-500 font-semibold'>Amzar VPN 2</span>");
+        document.setTitle("Welcome to <span class='text-blue-500 font-semibold'>Amzar VPN</span>");
         document.addInfo(`Total: ${proxyList.length}`);
         document.addInfo(`Page: ${page}/${Math.floor(proxyList.length / PROXY_PER_PAGE)}`);
 
